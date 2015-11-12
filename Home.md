@@ -1,4 +1,4 @@
-# Welcome to the helios wiki!
+# New Relic Helios wiki!
 **No credentials allowed.**
 
 ## Helios: A History
