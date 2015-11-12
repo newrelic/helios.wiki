@@ -1,3 +1,8 @@
-Welcome to the helios wiki!
+# Welcome to the helios wiki!
+**No credentials allowed.**
 
-No credentials allowed.
+## Helios: A History
+
+## Current Status
+
+## Future Directions
