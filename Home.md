@@ -2,6 +2,7 @@
 **No credentials allowed.**
 
 ## Helios: A History
+Helios is the API that controls the indirect lighting in the New Relic Portland office. You can change any of the lights to a RGB color of your choosing. Currently there are no access restrictions on what lights can be changed by whom. Please consider other teams as you experiment with Helios.
 
 ## Current Status
 
